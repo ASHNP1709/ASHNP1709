@@ -50,6 +50,6 @@ Event-driven chat and push notification architecture built over Firebase and Fir
 
 ### 📫 Connect with Me
 
-[LinkedIn](https://linkedin.com/in/ashish-singh) • [Email](mailto:ashishsungalia@gmail.com)
+[LinkedIn](https://linkedin.com/in/ashish-sungalia) • [Email](mailto:ashishsungalia@gmail.com)
 
 </div>
