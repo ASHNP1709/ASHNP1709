@@ -16,10 +16,13 @@ A seasoned engineer with over 10 years of professional experience architecting s
 `MySQL` | `PostgreSQL` | `Firebase` | `Firestore` | `Application Caching` | `Query Optimization`
 
 **APIs & Integrations**
-`Google Ads & GMB` | `Facebook & Instagram` | `LinkedIn Organic & Ads` | `Pinterest Ads` | `Stripe` | `PayPal`
+`Swagger / OpenAPI` | `REST API Design` | `Google Ads & GMB` | `Facebook & Instagram` | `LinkedIn Organic & Ads` | `Pinterest Ads` | `Stripe` | `PayPal`
 
 **DevOps & Tools**
 `Docker` | `Git / GitHub` | `Bitbucket` | `Jira` | `Postman` | `Linux` | `Agile/Scrum`
+
+**AI & Developer Tooling**
+`Claude Code` | `OpenAI Codex` | `MCP (Model Context Protocol)` | `Prompt Engineering` | `AI-Assisted Code Review`
 
 ---
 
